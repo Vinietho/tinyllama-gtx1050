@@ -1,0 +1,23 @@
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Model files (too large for git)
+*.gguf
+*.bin
+*.safetensors
+
+# Logs
+*.log
+experiments/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

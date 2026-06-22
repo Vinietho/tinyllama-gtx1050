@@ -1,0 +1,162 @@
+[
+  {
+    "task": "def sum_two(a, b):\n    return ",
+    "speed": 74.72244348367987,
+    "tokens": 150,
+    "time": 4.12,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def sort_list(numbers):\n    return ",
+    "speed": 79.1820377320137,
+    "tokens": 134,
+    "time": 3.79,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def read_file(filename):\n    with open(f",
+    "speed": 78.71243252376722,
+    "tokens": 150,
+    "time": 4.02,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "import json\n\ndef parse_json(s):\n    retu",
+    "speed": 78.60378539977621,
+    "tokens": 119,
+    "time": 3.63,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def reverse_str(s):\n    return ",
+    "speed": 77.86520598461591,
+    "tokens": 150,
+    "time": 4.03,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def factorial(n):\n    if n == 0:\n       ",
+    "speed": 78.19727799502179,
+    "tokens": 148,
+    "time": 4.0,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def is_prime(n):\n    if n < 2:\n        r",
+    "speed": 78.25015949990843,
+    "tokens": 150,
+    "time": 4.04,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def square_list(lst):\n    return ",
+    "speed": 77.86726745589468,
+    "tokens": 150,
+    "time": 4.03,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "class Student:\n    def __init__(self, na",
+    "speed": 77.61179202523316,
+    "tokens": 150,
+    "time": 4.06,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "import time\n\ndef timer(func):\n    def wr",
+    "speed": 77.73132323586171,
+    "tokens": 150,
+    "time": 4.04,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def test_sum():\n    assert sum_two(2,3)=",
+    "speed": 77.52050158865349,
+    "tokens": 150,
+    "time": 4.05,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def safe_divide(a, b):\n    try:\n        ",
+    "speed": 77.5924009106244,
+    "tokens": 150,
+    "time": 4.04,
+    "ok": false,
+    "error": "File \"<string>\", line 7\n    def  safe_multiply(a, b):\n                             ^\nIndentationErro"
+  },
+  {
+    "task": "def fibonacci(n):\n    if n <= 1:\n       ",
+    "speed": 77.46512910523803,
+    "tokens": 117,
+    "time": 3.62,
+    "ok": false,
+    "error": "Traceback (most recent call last):\n  File \"<string>\", line 8, in <module>\n  File \"<string>\", line 4,"
+  },
+  {
+    "task": "def find_max(lst):\n    if not lst:\n     ",
+    "speed": 77.41680795726592,
+    "tokens": 131,
+    "time": 3.82,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def remove_duplicates(lst):\n    return ",
+    "speed": 78.40737279097635,
+    "tokens": 113,
+    "time": 3.54,
+    "ok": false,
+    "error": "Traceback (most recent call last):\n  File \"<string>\", line 3, in <module>\nAssertionError"
+  },
+  {
+    "task": "import csv\n\ndef read_csv(filename):\n    ",
+    "speed": 77.01470756053946,
+    "tokens": 137,
+    "time": 3.88,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "import json\n\ndef write_json(filename, da",
+    "speed": 77.1387489534843,
+    "tokens": 150,
+    "time": 4.07,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "class Calculator:\n    def add(self, a, b",
+    "speed": 76.87190782750764,
+    "tokens": 150,
+    "time": 4.09,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "import time\n\ndef logDecorator(func):\n   ",
+    "speed": 77.41184339274433,
+    "tokens": 150,
+    "time": 4.09,
+    "ok": true,
+    "error": ""
+  },
+  {
+    "task": "def greet(name: str, age: int) -> str:\n ",
+    "speed": 77.94018827821698,
+    "tokens": 111,
+    "time": 3.52,
+    "ok": true,
+    "error": ""
+  }
+]
